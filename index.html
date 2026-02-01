@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة الدعم النفسي - غزة</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar-custom">
+        <div class="container-custom">
+            <a class="logo" href="#"> أمان <i class="fas fa-heart"></i></a>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+                <li><a href="#faq">أسئلة شائعة</a></li>
+                <li><a href="#media">الوسائط</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <header id="home" class="hero-section">
+            <section class="hero-content">
+                <h1>نحن معك في طريق التعافي</h1>
+                <p>منصة لتقديم الدعم النفسي والتوعوي لأهالينا في غزة</p>
+                <a href="#contact" class="btn-warning-custom">احجز جلسة الآن</a>
+            </section>
+        </header>
+
+        <section id="services" class="services-container">
+            <h2>ماذا نقدم؟</h2>
+            <article class="services-grid" id="services-list">
+                <aside class="custom-card">
+                    <i class="fas fa-user-md fa-2x"></i>
+                    <h3>استشارات فردية</h3>
+                    <p>دعم متخصص وسري</p>
+                </aside>
+                <aside class="custom-card">
+                    <i class="fas fa-users fa-2x"></i>
+                    <h3>جلسات جماعية</h3>
+                    <p>مشاركة وتفريغ انفعالي</p>
+                </aside>
+            </article>
+        </section>
+
+        <section id="faq" class="faq-section">
+            <h2>أسئلة شائعة</h2>
+            <details class="faq-item" open>
+                <summary>كيف أبدأ أول جلسة دعم؟</summary>
+                <p>يمكنك ذلك عبر تعبئة نموذج التواصل أسفل الصفحة وسيتواصل معك مختص.</p>
+            </details>
+            <details class="faq-item">
+                <summary>هل الخدمة مجانية؟</summary>
+                <p>نعم، كافة خدمات الدعم النفسي الأولي تقدم بشكل تطوعي ومجاني.</p>
+            </details>
+        </section>
+
+        <section id="media" class="media-section">
+            <h2>فيديو توعوي</h2>
+            <figure>
+                <video controls>
+                    <source src="videoplayback.mp4" type="video/mp4">
+                </video>
+            </figure>
+        </section>
+
+        <section class="schedule-section">
+            <h3>ساعات العمل</h3>
+            <table class="custom-table">
+                <thead>
+                    <tr>
+                        <th>اليوم</th>
+                        <th>الفترة الصباحية</th>
+                        <th>الفترة المسائية</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>السبت</td>
+                        <td>8:00 ص - 12:00 م</td>
+                        <td>4:00 م - 8:00 م</td>
+                    </tr>
+                    <tr>
+                        <td>الاثنين</td>
+                        <td>8:00 ص - 12:00 م</td>
+                        <td>4:00 م - 8:00 م</td>
+                    </tr>
+                    <tr>
+                        <td>الخميس</td>
+                        <td>8:00 ص - 12:00 م</td>
+                        <td>4:00 م - 8:00 م</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>اتصل بنا</h2>
+            <form id="contactForm" class="custom-form">
+                <label for="name">الاسم:</label>
+                <input type="text" id="name" required placeholder="أدخل اسمك">
+                
+                <label for="email">البريد الإلكتروني:</label>
+                <input type="email" id="email" required placeholder="example@mail.com">
+                
+                <label for="message">رسالتك:</label>
+                <textarea rows="3" id="message" placeholder="اكتب رسالتك هنا..."></textarea>
+                
+                <button type="submit" class="btn-submit">إرسال</button>
+            </form>
+            <p id="msgResponse"></p>
+        </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
